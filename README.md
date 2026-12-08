@@ -28,13 +28,3 @@ Several functionalities are available:
 - Refresh the page (remove new tickboxes and uncheck boxes) using the `Refresh page` button on the top left.
 
 Initial items are not deletable, but you can check the "not concerned" box in grey.
-
-### TO DO
-- [x] Check the removing event (list are removed if enter on keyboard)
-- [x] Save the edited file - Possible but CSS is missing ...
-- [ ] Find a way to not edit CSS path inside the HTML file (save into cookies is bad idea)
-- [x] Change name files
-- [x] ~Make github page to have a printed version~ - Add a printer button to save into PDF
-- [x] Check the initial list of each section
-- [x] Check sections
-- [x] Custom titles
